@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KATANA // Neon Ronin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <div class="intro-overlay" id="intro">
+      <div class="rain"></div>
+      <div class="fog fog-a"></div>
+      <div class="fog fog-b"></div>
+      <div class="samurai-silhouette" aria-hidden="true"></div>
+      <div class="katana-sequence">
+        <span class="blade"></span>
+        <span class="sheath"></span>
+      </div>
+      <div class="slash" id="slash"></div>
+      <div class="spark-layer"></div>
+      <div class="shockwave"></div>
+      <p class="loading-text">Forging the storm…</p>
+      <audio id="rainAudio" preload="auto" loop>
+        <source src="https://cdn.pixabay.com/audio/2024/02/13/audio_9800543f0c.mp3" type="audio/mp3" />
+      </audio>
+      <audio id="thunderAudio" preload="auto">
+        <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_2854f6f5a3.mp3" type="audio/mp3" />
+      </audio>
+      <button id="startExperience" class="start-btn">Enter Experience</button>
+    </div>
+
+    <main id="home" class="hidden">
+      <header class="nav glass">
+        <div class="logo">KATANA<span>2077</span></div>
+        <nav>
+          <a href="#story">Story</a>
+          <a href="#tech">Craft</a>
+          <a href="#join">Join</a>
+        </nav>
+      </header>
+
+      <section class="hero" id="story">
+        <div class="hero-bg"></div>
+        <div class="rain rain-hero"></div>
+        <div class="smoke"></div>
+        <div class="hero-content glass reveal">
+          <p class="kanji">刃 • 未来 • 影</p>
+          <h1>THE EDGE OF SILENCE.<br />THE SLASH OF TOMORROW.</h1>
+          <p>
+            An ultra-premium cyberpunk katana experience where ritual steel,
+            neon rain, and cinematic combat craft the next luxury legend.
+          </p>
+          <div class="cta-wrap">
+            <button class="cta primary">Begin Chapter 01</button>
+            <button class="cta secondary">Watch Trailer</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="features" id="tech">
+        <article class="card glass reveal">
+          <h3>Cinematic Intro Engine</h3>
+          <p>Slow-burn reveal, dramatic unsheathing, and velocity slash transition.</p>
+        </article>
+        <article class="card glass reveal">
+          <h3>Luxury Motion System</h3>
+          <p>Parallax rain, glow trails, and UI micro-interactions tuned for 60fps.</p>
+        </article>
+        <article class="card glass reveal">
+          <h3>Cyber Tokyo Identity</h3>
+          <p>Crimson/silver contrast, neon blue energy, and calligraphy accents.</p>
+        </article>
+      </section>
+
+      <section class="join reveal" id="join">
+        <h2>Join The Ronin Circle</h2>
+        <p>Private drops, cinematic chapters, and collector-only experiences.</p>
+        <button class="cta primary">Request Invite</button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
